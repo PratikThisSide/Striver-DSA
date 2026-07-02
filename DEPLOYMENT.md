@@ -16,6 +16,9 @@
 mysql -u admin -p -e "CREATE DATABASE dsa_mastery;"
 ```
 
+
+### ...----...
+
 ### Production MySQL (e.g. Aiven, PlanetScale, or Render MySQL)
 1. Create a MySQL instance from your provider of choice.
 2. Note the host, port, database name, user, and password.
