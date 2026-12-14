@@ -1,7 +1,7 @@
 const STORAGE_KEY = "striver-dsa-progress";
 
 function generateId() {
-  let id = localStorage.getItem("dsa-session-id");
+  let id = localStorage.getItem("striver-session-id");
   if (!id) {
     id = "striver-" + Math.random().toString(36).substring(2, 10);
     localStorage.setItem("striver-session-id", id);
